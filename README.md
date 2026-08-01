@@ -21,22 +21,34 @@ My journey began with **C and C++**, where I developed a solid foundation in pro
 I enjoy building practical projects, analyzing datasets, creating dashboards, and experimenting with emerging technologies. My goal is to continuously learn, build, and contribute while growing as a Data Scientist.
 
 ---
-
 ## Tech Stack & Tools
 
+### Languages
+
 <p align="left">
+  <img src="https://img.icons8.com/color/48/c-programming.png" alt="C" />
   <img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="C++" />
   <img src="https://img.icons8.com/color/48/python.png" alt="Python" />
-  <img src="https://img.icons8.com/color/48/pandas.png" alt="Pandas" />
-  <img src="https://img.icons8.com/color/48/numpy.png" alt="NumPy" />
-  <img src="https://img.icons8.com/color/48/c-programming.png" alt="C" />
   <img src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML" />
   <img src="https://img.icons8.com/color/48/css3.png" alt="CSS" />
+  <img src="https://img.icons8.com/external-soft-fill-juicy-fish/48/external-sql-coding-and-development-soft-fill-soft-fill-juicy-fish.png" alt="SQL" />
+</p>
+
+### Data Science
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/pandas.png" alt="Pandas" />
+  <img src="https://img.icons8.com/color/48/numpy.png" alt="NumPy" />
   <img src="https://img.icons8.com/color/48/matplotlib.png" alt="Matplotlib" />
   <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48" alt="Seaborn" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="48" alt="Scikit-Learn" />
-  <img src="https://img.icons8.com/external-soft-fill-juicy-fish/48/external-sql-coding-and-development-soft-fill-soft-fill-juicy-fish.png" alt="SQL" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" alt="PostgreSQL" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40" alt="Scikit-Learn" />
+</p>
+
+### Backend & Database
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="40" alt="FastAPI" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL" />
 </p>
 
 ### Tools
