@@ -89,8 +89,14 @@ I enjoy building practical projects, analyzing datasets, creating dashboards, an
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mianxabdullah&show_icons=true&theme=github_dark" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mianxabdullah&layout=compact&theme=github_dark" width="40%" />
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=mianxabdullah&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff&border_color=30363d"
+    height="170"
+  />
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mianxabdullah&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d"
+    height="170"
+  />
 </p>
 
 ---
